@@ -1,0 +1,11 @@
+# Search crawlers may access public research and profile pages.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://agyemang1z.github.io/sitemap.xml

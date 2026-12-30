@@ -1,0 +1,5 @@
+# Publication discovery files
+
+The existing academic site is preserved. The publication section is now pre-rendered in `index.html` (rather than requiring JavaScript). `research/index.html` and the individual article records are static HTML; `research/publications.json`, `.bib` and `.csv` contain verified citation metadata. `robots.txt` and `sitemap.xml` support search crawler discovery. `llms.txt` provides an optional text index and is not an indexing guarantee.
+
+When adding or revising a paper, verify its DOI, exact title, author order, journal, publication year, volume and locator with the publisher. Update the public HTML list, the matching `CV_DATA.publications` fallback, the detail page, research index, JSON and bibliography exports, sitemap, and text index. Keep original publication URLs and explicitly identify corrections or retractions. Only redistribute PDFs or author-written abstracts if the license/rights permit it. The research overview on each page is not the publisher's abstract.
